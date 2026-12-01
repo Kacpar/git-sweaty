@@ -36515,5 +36515,31 @@
     "start_date_local": "2026-11-28T10:19:04Z",
     "type": "GravelRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21178236760",
+    "moving_time": 590.0,
+    "name": "Afternoon Row",
+    "raw_activity_type": "Rowing",
+    "raw_type": "Rowing",
+    "start_date_local": "2026-11-30T16:59:51Z",
+    "type": "Rowing",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21178236770",
+    "moving_time": 3627.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-30T17:13:15Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
