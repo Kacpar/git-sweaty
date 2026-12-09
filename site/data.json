@@ -19739,6 +19739,20 @@
       "subtype": "WeightTraining",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 17,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 17,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -42923,6 +42937,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 661.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21275125603"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 661.0
         }
       },
       "Rowing": {
@@ -44679,6 +44702,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 4106.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21275131590"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3171.0
         }
       },
       "Workout": {
@@ -44739,7 +44771,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T03:52:56.122597+00:00",
+  "generated_at": "2026-12-09T01:03:22.706165+00:00",
   "other_bucket": "OtherSports",
   "repo": "Kacpar/git-sweaty",
   "source": "strava",
