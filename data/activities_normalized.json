@@ -38608,5 +38608,44 @@
     "start_date_local": "2026-12-11T06:38:20Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 18578.9,
+    "elevation_gain": 71.0,
+    "id": "21318724942",
+    "moving_time": 2013.0,
+    "name": "Zwift - Greater London Flat in London",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-12T05:35:29Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 17537.1,
+    "elevation_gain": 288.0,
+    "id": "21319151535",
+    "moving_time": 1988.0,
+    "name": "Zwift - Race: Stage 1 - ZRacing - Halo Series - WhatYumeziWe'reLost? (B)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-12T06:11:27Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 21777.2,
+    "elevation_gain": 18.0,
+    "id": "21319641600",
+    "moving_time": 2385.0,
+    "name": "Zwift - 6 x 4 Min Lightning Laps in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-12T06:46:14Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

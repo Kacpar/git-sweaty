@@ -26729,6 +26729,33 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21308095868",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 5,
+      "name": "Zwift - Greater London Flat in London",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21318724942",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 6,
+      "name": "Zwift - Race: Stage 1 - ZRacing - Halo Series - WhatYumeziWe'reLost? (B)",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21319151535",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 6,
+      "name": "Zwift - 6 x 4 Min Lightning Laps in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21319641600",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -50888,6 +50915,17 @@
           "distance": 62300.600000000006,
           "elevation_gain": 307.0,
           "moving_time": 6988.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21318724942",
+            "21319151535",
+            "21319641600"
+          ],
+          "count": 3,
+          "distance": 57893.2,
+          "elevation_gain": 377.0,
+          "moving_time": 6386.0
         }
       },
       "VirtualRun": {
@@ -51429,7 +51467,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:23:29.368821+00:00",
+  "generated_at": "2026-12-13T05:48:49.481888+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",
