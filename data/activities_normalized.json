@@ -38647,5 +38647,18 @@
     "start_date_local": "2026-12-12T06:46:14Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 102308.0,
+    "elevation_gain": 55.0,
+    "id": "21332602901",
+    "moving_time": 10785.0,
+    "name": "Not So Lightning Laps",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T05:33:19Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

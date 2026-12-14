@@ -26756,6 +26756,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21319641600",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 5,
+      "name": "Not So Lightning Laps",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21332602901",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -50926,6 +50935,15 @@
           "distance": 57893.2,
           "elevation_gain": 377.0,
           "moving_time": 6386.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21332602901"
+          ],
+          "count": 1,
+          "distance": 102308.0,
+          "elevation_gain": 55.0,
+          "moving_time": 10785.0
         }
       },
       "VirtualRun": {
@@ -51467,7 +51485,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:48:49.481888+00:00",
+  "generated_at": "2026-12-14T05:26:08.147140+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/3007926",
   "repo": "StevieFree/git-sweaty",
