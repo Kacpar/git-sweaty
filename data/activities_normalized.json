@@ -38660,5 +38660,44 @@
     "start_date_local": "2026-12-13T05:33:19Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 20093.8,
+    "elevation_gain": 102.0,
+    "id": "21361249359",
+    "moving_time": 2207.0,
+    "name": "Zwift - Neon Flats in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T18:54:46Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 29189.2,
+    "elevation_gain": 162.0,
+    "id": "21361538631",
+    "moving_time": 2691.0,
+    "name": "Zwift - Race: Zwift Racing League 2026/27 Round 2: Team Tempo - Open Lavender League Division 1 - Race 5 (C)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T19:35:22Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 13197.0,
+    "elevation_gain": 209.0,
+    "id": "21361706695",
+    "moving_time": 1948.0,
+    "name": "Zwift - Lady Liberty in New York",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T20:22:05Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
