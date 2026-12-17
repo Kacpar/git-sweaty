@@ -38699,5 +38699,70 @@
     "start_date_local": "2026-12-15T20:22:05Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 13213.3,
+    "elevation_gain": 140.0,
+    "id": "21372418221",
+    "moving_time": 1584.0,
+    "name": "Zwift - D\u00f9n Dash in Scotland",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T18:09:24Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 10918.1,
+    "elevation_gain": 92.0,
+    "id": "21372564086",
+    "moving_time": 1258.0,
+    "name": "Zwift - Three Village Loop in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T18:36:15Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21372751051",
+    "moving_time": 1203.0,
+    "name": "Evening Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-16T19:03:52Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 16610.8,
+    "elevation_gain": 160.0,
+    "id": "21376242982",
+    "moving_time": 1985.0,
+    "name": "Zwift - Richmond Circuit in Richmond",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-17T05:08:55Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 37313.8,
+    "elevation_gain": 114.0,
+    "id": "21376933243",
+    "moving_time": 3619.0,
+    "name": "with Betty",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-17T05:44:37Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
